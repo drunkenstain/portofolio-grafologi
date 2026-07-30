@@ -122,7 +122,6 @@
             -webkit-text-fill-color: transparent;
         }
 
-        /* Sub-heading / Description */
         .hero-description {
             font-size: clamp(1rem, 2vw, 1.2rem);
             color: #E0D7E5;
@@ -199,7 +198,6 @@
             line-height: 1.5;
         }
 
-        /* CTA Area & Buttons */
         .cta-wrapper {
             display: flex;
             flex-wrap: wrap;
@@ -373,9 +371,7 @@
         document.addEventListener('DOMContentLoaded', () => {
             const enrollBtn = document.getElementById('btnEnroll');
 
-            // Smooth Scroll & Ripple Effect
             enrollBtn.addEventListener('click', (e) => {
-                // Efek click animasi sederhana
                 enrollBtn.style.transform = 'scale(0.95)';
                 setTimeout(() => {
                     enrollBtn.style.transform = '';
